@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>سوشي باتو | مطبخ سحابي - توصيل داخل بغداد</title>
+<meta name="description" content="سوشي باتو - مطبخ سحابي متخصص بالسوشي الياباني والمطبوخ. توصيل داخل بغداد فقط." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">تخطي إلى القائمة</a>
+
+<!-- ============ CONVEYOR TICKER (delivery / hours / wait time) ============ -->
+<div class="ticker" role="note" aria-label="معلومات التوصيل">
+  <div class="ticker-track">
+    <span class="ticker-item ticker-warning">🚫 التوصيل داخل بغداد فقط بقيمة 3,000 د.ع - لا يوجد توصيل لأطراف ومناطق خارج بغداد</span>
+    <span class="ticker-item">🕚 ساعات الاستقبال: من 11:00 صباحاً إلى 12:00 ليلاً</span>
+    <span class="ticker-item">⏱️ وقت الانتظار: نعدك بتجهيز وتوصيل طلبك بكل دقة خلال 90 - 120 دقيقة</span>
+    <span class="ticker-item ticker-warning">🚫 التوصيل داخل بغداد فقط بقيمة 3,000 د.ع - لا يوجد توصيل لأطراف ومناطق خارج بغداد</span>
+    <span class="ticker-item">🕚 ساعات الاستقبال: من 11:00 صباحاً إلى 12:00 ليلاً</span>
+    <span class="ticker-item">⏱️ وقت الانتظار: نعدك بتجهيز وتوصيل طلبك بكل دقة خلال 90 - 120 دقيقة</span>
+  </div>
+</div>
+
+<!-- ============ STICKY NAVIGATION ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap">
+
+    <a href="#top" class="brand" aria-label="سوشي باتو - الرئيسية">
+      <img src="logo.png" alt="سوشي باتو" class="logo-img">
+      <span class="brand-text">
+        <span class="brand-name">سوشي باتو</span>
+        <span class="brand-sub">مطبخ سحابي · توصيل داخل بغداد</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="#menu">القائمة</a>
+      <a href="#info">التوصيل والأوقات</a>
+      <a href="#checkoutForm">إتمام الطلب</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-expanded="false" aria-controls="searchBar" aria-label="فتح البحث">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" id="cartToggle" aria-expanded="false" aria-controls="cartDrawer" aria-label="فتح السلة">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"/><circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="فتح القائمة">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="search-bar" id="searchBar" hidden>
+    <div class="search-inner">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="search" id="menuSearch" placeholder="ابحث في القائمة — «سالمون»، «ماكي»، «كراب»…" aria-label="ابحث في القائمة">
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" hidden aria-label="التنقل - جوال">
+    <a href="#menu">القائمة</a>
+    <a href="#info">التوصيل والأوقات</a>
+    <a href="#checkoutForm">إتمام الطلب</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-texture" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">مطبخ سحابي 100% · بلا فرع، توصيل فقط</p>
+
+      <div class="hero-logo" aria-hidden="true">
+        <img src="logo.png" alt="" class="logo-img">
+      </div>
+
+      <h1 class="hero-title">سوشي طازج،<br>يوصلك أينما كنت ببغداد.</h1>
+      <p class="hero-desc">أكثر من 50 صنف بين السوشي الياباني التقليدي والمطبوخ، تحضير لحظة الطلب،
+        وتوصيل مضبوط خلال 90–120 دقيقة لأي عنوان داخل بغداد.</p>
+
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">تصفح القائمة</a>
+        <a href="#info" class="btn btn-ghost">التوصيل والأوقات</a>
+      </div>
+
+      <dl class="hero-stats">
+        <div><dt>+50</dt><dd>صنف سوشي</dd></div>
+        <div><dt>90-120</dt><dd>دقيقة توصيل</dd></div>
+        <div><dt>3,000</dt><dd>د.ع توصيل ثابت</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ PROMINENT INFO BANNER ============ -->
+  <section class="info-banner" id="info">
+    <div class="info-grid">
+      <div class="info-card info-card-warning">
+        <span class="info-icon" aria-hidden="true">🚫</span>
+        <h3>منطقة التوصيل</h3>
+        <p>التوصيل داخل بغداد فقط بقيمة 3,000 د.ع</p>
+        <p class="info-sub">لا يوجد توصيل لأطراف ومناطق خارج بغداد</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon" aria-hidden="true">🕚</span>
+        <h3>ساعات الاستقبال</h3>
+        <p>من 11:00 صباحاً إلى 12:00 ليلاً</p>
+        <p class="info-sub">يومياً</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon" aria-hidden="true">⏱️</span>
+        <h3>وقت الانتظار</h3>
+        <p>نعدك بتجهيز وتوصيل طلبك بكل دقة</p>
+        <p class="info-sub">خلال 90 - 120 دقيقة</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon" aria-hidden="true">🛵</span>
+        <h3>طريقة الاستلام</h3>
+        <p>توصيل فقط لباب المنزل</p>
+        <p class="info-sub">لا يوجد خيار استلام من المطبخ</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORY FILTER + MENU ============ -->
+  <section class="menu-section" id="menu">
+    <div class="section-head">
+      <p class="section-eyebrow">القائمة</p>
+      <h2>وش نطبخلك اليوم</h2>
+      <p class="section-desc">كل قطعة تُحضّر عند الطلب. فلتر حسب القسم أو ابحث عن صنف معيّن.</p>
+    </div>
+
+    <div class="category-bar" id="categoryBar" role="tablist" aria-label="أقسام القائمة">
+      <button class="chip is-active" data-category="all" role="tab" aria-selected="true">الكل</button>
+      <button class="chip" data-category="traditional" role="tab" aria-selected="false">السوشي الياباني</button>
+      <button class="chip" data-category="cooked" role="tab" aria-selected="false">السوشي المطبوخ</button>
+      <button class="chip" data-category="combo" role="tab" aria-selected="false">البوكسات المشكلة</button>
+    </div>
+
+    <p class="no-results" id="noResults" hidden>لا توجد أصناف مطابقة لبحثك. جرّب «سالمون» أو «ماكي».</p>
+
+    <div id="menuContainer"><!-- Sections injected by script.js --></div>
+  </section>
+
+</main>
+
+<!-- ============ CUSTOMER INFO + CHECKOUT ============ -->
+<section class="checkout-section" id="checkoutForm">
+  <div class="section-head">
+    <p class="section-eyebrow">الخطوة الأخيرة</p>
+    <h2>بيانات التوصيل</h2>
+    <p class="section-desc">سنرسل طلبك مباشرة عبر واتساب لتأكيد التفاصيل.</p>
+  </div>
+
+  <form class="order-form" id="orderForm" novalidate>
+    <div class="form-row">
+      <label for="custName">الاسم الكامل</label>
+      <input type="text" id="custName" name="custName" placeholder="مثال: أحمد كريم" required>
+    </div>
+    <div class="form-row">
+      <label for="custPhone">رقم الهاتف</label>
+      <input type="tel" id="custPhone" name="custPhone" placeholder="07XX XXX XXXX" required>
+    </div>
+    <div class="form-row">
+      <label for="custAddress">العنوان (داخل بغداد فقط)</label>
+      <textarea id="custAddress" name="custAddress" rows="2" placeholder="المنطقة، الحي، أقرب نقطة دالة" required></textarea>
+    </div>
+    <div class="form-row">
+      <label for="custNotes">ملاحظات للمطبخ <span class="optional">(اختياري)</span></label>
+      <textarea id="custNotes" name="custNotes" rows="2" placeholder="حساسية، درجة حرارة التوصيل، إلخ…"></textarea>
+    </div>
+    <p class="form-error" id="formError" hidden>يرجى تعبئة الاسم ورقم الهاتف والعنوان قبل إرسال الطلب.</p>
+  </form>
+</section>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="drawer-overlay" id="drawerOverlay" hidden></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="طلبك" aria-hidden="true">
+  <div class="ticket">
+    <div class="ticket-head">
+      <h2>طلبك</h2>
+      <button class="icon-btn" id="cartClose" aria-label="إغلاق السلة">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="ticket-perf" aria-hidden="true"></div>
+
+    <div class="ticket-body" id="cartItems">
+      <p class="cart-empty" id="cartEmpty">سلتك فارغة. أضف أصناف من القائمة.</p>
+    </div>
+
+    <div class="ticket-perf" aria-hidden="true"></div>
+
+    <div class="ticket-summary">
+      <div class="summary-line"><span>مجموع الأصناف</span><span id="subtotal">0 د.ع</span></div>
+      <div class="summary-line"><span>التوصيل (بغداد فقط)</span><span id="delivery">3,000 د.ع</span></div>
+      <div class="summary-line total"><span>المجموع الكلي</span><span id="total">0 د.ع</span></div>
+    </div>
+
+    <button class="btn btn-primary btn-block" id="checkoutBtn">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.71.45 3.38 1.3 4.85L2 22l5.36-1.4a9.9 9.9 0 0 0 4.68 1.19h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.14c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.11.11-1.79-.11a16.5 16.5 0 0 1-1.6-.6c-2.82-1.22-4.66-4.07-4.8-4.26-.14-.19-1.15-1.53-1.15-2.92s.72-2.07.98-2.36c.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.58.8 2 .87 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.28.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.71-.83.9-1.11.19-.28.37-.24.63-.14.26.1 1.65.78 1.94.92.29.14.48.21.55.33.07.12.07.68-.17 1.35z"/></svg>
+      إرسال الطلب عبر واتساب
+    </button>
+    <p class="ticket-note">سيتم فتح واتساب لمراجعة طلبك قبل الإرسال — لا يتم أي خصم تلقائي.</p>
+  </div>
+</aside>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo.png" alt="سوشي باتو" class="logo-img logo-img-footer">
+      <div>
+        <p class="brand-name">سوشي باتو</p>
+        <p class="brand-sub">مطبخ سحابي — توصيل داخل بغداد فقط</p>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>الأوقات</h3>
+      <ul>
+        <li><span>الاستقبال</span><span>11:00 ص – 12:00 م</span></li>
+        <li><span>وقت التوصيل</span><span>90 – 120 دقيقة</span></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>التوصيل</h3>
+      <ul class="plain">
+        <li>داخل بغداد فقط</li>
+        <li>رسم توصيل ثابت: 3,000 د.ع</li>
+        <li>لا يوجد استلام ذاتي</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>تواصل معنا</h3>
+      <ul class="plain">
+        <li><a href="https://wa.me/9647752529292" target="_blank" rel="noopener">واتساب: 07752529292+</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-base">
+    <p>© 2026 سوشي باتو. جميع الأسعار بالدينار العراقي وقابلة للتغيير دون إشعار مسبق.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
